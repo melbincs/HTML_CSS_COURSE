@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<head>
+    <title>Buttons</title>
+</head>
+
+<body>
+
+
+<style>
+    .subscribe_button {
+        background-color: rgb(204, 0, 0);
+        color: white;
+        border: none;
+        height: 35px;
+        width: 110px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-right: 8px;
+        transition: opacity 0.15s;
+    }
+    .subscribe_button:hover{
+        opacity: 0.8;
+        
+    }
+    .subscribe_button:active{
+        opacity: 0.5;
+       
+    }
+    .join_button{
+        background-color: white;
+        color:rgb(6, 95, 212);
+        border-color: rgb(81, 81, 253);
+        border-style: solid;
+        border-width: 1px;
+        height: 40px;
+        width: 70px;
+        border-radius: 4px;
+        cursor: pointer;
+         margin-right: 10px;
+         transition: background-color 0.15s, color 0.15s ;
+
+    }
+    .join_button:hover{
+        background-color:rgb(6, 95, 212);
+        color: white;
+    }
+    .join_button:active{
+        opacity: 0.7;
+    }
+    .tweet_button{
+        background-color: rgb(2, 158, 255);
+        color: white;
+        border-width: 0px;
+        width: 80px;
+        height: 35px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 15px;
+        transition: box-shadow 0.15s,opacity 0.15s;
+        
+       
+    }
+    .tweet_button:hover{
+        box-shadow:5px 5px 10px rgba(0,0,0,0.15) ;
+        
+    }
+    .tweet_button:active{
+        opacity: 0.8;
+    }
+    
+</style>
+<button class="subscribe_button">SUBSCRIBE</button>
+<button class="join_button">JOIN</button>
+<button class="tweet_button">Tweet</button>
+
+</body>
